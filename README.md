@@ -13,9 +13,9 @@ WSO2 API Manager is a complete platform for building, integrating, and exposing 
 
 It allows API developers to design, publish, and manage the lifecycle of APIs and API product managers to create API products from one or more APIs.
 
-To learn more about WSO2 API Manager please visit https://wso2.com/api-management/.
+To learn more about WSO2 API Manager ,  please visit https://wso2.com/api-management/.
 
-> If you run your workloads on Kubernetes, we recommend you check our specific solution for the Kubernetes platform https://wso2.com/api-platform-for-k8s/
+> If you run your workloads on Kubernetes, we recommend checking our specific solution for the Kubernetes platform: https://wso2.com/api-platform-for-k8s/
 
 ## Why WSO2 API Manager?
 
@@ -45,12 +45,12 @@ Refer to this page to consult pre-requisites based on your target architecture a
 
 1. This product requires a JDK to run. We support JDK from v17 through v21. Check our [supported JDKs](https://apim.docs.wso2.com/en/latest/install-and-setup/setup/reference/product-compatibility/#tested-operating-systems-and-jdks) documentation  for a complete list.
 2. Make sure you have set the `JAVA_HOME` environment variable to point to your JDK. See [this documentation](https://apim.docs.wso2.com/en/latest/install-and-setup/install/installing-the-product/installing-api-m-runtime/#setting-up-java_home) if you need help doing so.
-3. Extract the wso2am-4.7.0-SNAPSHOT.zip and go to the 'bin' directory
-4. Run the api-manager.sh or api-manager.bat script based on your operating system.
+3. Extract the `wso2am-4.7.0-SNAPSHOT.zip` file and navigate to the `bin` directory.
+4. Run the `api-manager.sh` or `api-manager.bat` script based on your operating system.
 5. Access the respective WSO2 API-M interfaces
    * **API Publisher** web application is running at: https://localhost:9443/publisher.
      You may sign in to the Publisher using the default administrator credentials (username: admin, password: admin).
-   * **Developer Portal** web application is running at: - https://localhost:9443/devportal \
+     **Developer Portal** web application is running at: https://localhost:9443/devportal.
      You may sign in to the Developer Portal using the default administrator credentials (username: admin, password: admin).
 
 ### Exposing your first API
